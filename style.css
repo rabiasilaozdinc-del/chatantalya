@@ -1,0 +1,53 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, sans-serif; }
+body {
+    background: url("https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1600&q=80") no-repeat center center fixed;
+    background-size: cover;
+    color: #333;
+}
+
+header {
+    background: #000c8c; color: white; padding: 15px 30px;
+    display: flex; justify-content: space-between; align-items: center;
+}
+nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: bold; }
+nav a:hover { text-decoration: underline; }
+
+.container { padding: 30px; max-width: 1200px; margin: auto; }
+h1 { color: #02008c; margin-bottom: 20px; }
+
+
+.cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+.card {
+    perspective: 1000px; height: 350px; cursor: pointer;
+    
+}
+.card-inner {
+    position: relative; width: 100%; height: 100%;
+    transition: transform 0.6s; transform-style: preserve-3d;
+}
+.card.flipped .card-inner { transform: rotateY(180deg); }
+
+.card-front, .card-back {
+    position: absolute; width: 100%; height: 100%;
+    backface-visibility: hidden; border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    display: flex; flex-direction: column; justify-content: center;
+    align-items: center; padding: 20px; text-align: center;
+}
+.card-front {
+    background: white; border: 2px solid #00798c;
+}
+.card-front h3 { color: #00798c; margin-bottom: 10px; }
+.card-front p { font-size: 0.95em; color: #555; }
+
+.card-back {
+    transform: rotateY(180deg); background: #e0f2f1;
+    overflow: hidden; padding: 0;
+}
+.card-back img { width: 100%; height: 100%; object-fit: cover; }
+
+
+.about-box {
+    background: white; padding: 30px; border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); line-height: 1.8;
+}
