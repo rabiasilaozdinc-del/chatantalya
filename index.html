@@ -1,29 +1,63 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <title>Antalya - Hakkında</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Antalya - Hakkında</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <div>Deniz, tarih ve doğanın buluştuğu şehir</div>
-        <nav>
-            <a href="index.html">Hakkında</a>
-            <a href="gez.html">Gezilecek Yerler</a>
-            <a href="yemek.html">Yemekler</a>
-        </nav>
-    </header>
-    <div class="container">
-        <h1>Antalya Hakkında</h1>
-        <div class="about-box">
-            <p>Antalya, Türkiye'nin güneyinde Akdeniz kıyısında yer alan bir şehirdir. Her yıl milyonlarca turist gelir, bu yüzden "Türkiye'nin turizm başkenti" olarak bilinir. Torosların eteklerinden başlayıp masmavi Akdeniz'e uzanan doğası, binlerce yıllık tarihi kalıntıları ve eşsiz mutfağıyla her mevsim ziyaretçilerini büyüler.</p>
-            <p style="margin-top: 15px;">Antalya, Kaleiçi'nin dar sokaklarından Düden Şelalesi'nin gürültüsüne, Aspendos'un tiyatrosundan Konyaaltı'nın çakıllarına kadar her şeyi bir arada sunar.</p>
-        </div>
-    </div>
-    <script src="script.css"></script>
+
+  <header>
+    <h1>Antalya</h1>
+    <nav>
+      <a href="index.html" class="aktif">Hakkında</a>
+      <a href="mekanlar.html">Gezilecek Yerler</a>
+      <a href="yemekler.html">Lezzetler</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="giris kapak">
+      <h2>Akdeniz'in incisi: Antalya</h2>
+      <p>
+        Antalya, Türkiye'nin güneyinde, Akdeniz kıyısında yer alan büyük bir şehirdir.
+        Yılın büyük bölümünde güneşli olan şehir; mavi denizi, Toros Dağları'nın
+        yeşil manzarası ve binlerce yıllık tarihiyle her yıl milyonlarca turisti ağırlar.
+      </p>
+    </section>
+
+    <section class="bilgi-kutulari">
+      <div class="kutu">
+        <h3>Konum</h3>
+        <p>Akdeniz Bölgesi, Türkiye'nin güneyi</p>
+      </div>
+      <div class="kutu">
+        <h3>İklim</h3>
+        <p>Yazlar sıcak ve kurak, kışlar ılık ve yağışlı</p>
+      </div>
+      <div class="kutu">
+        <h3>Tarih</h3>
+        <p>Şehir, Bergama Kralı II. Attalos tarafından MÖ 2. yüzyılda kuruldu.</p>
+      </div>
+    </section>
+
+    <section class="giris">
+      <h2>Neden Antalya?</h2>
+      <p>
+        Hem denizde yüzüp hem de antik tiyatroları gezebileceğiniz nadir şehirlerden biri.
+        Üstüne bir de yöresel yemekler eklenince tatil planı tamam!
+        Sayfalardan gezilecek yerlere ve lezzetlere göz atabilirsiniz.
+      </p>
+      <button id="selamButonu">Bir tıkla!</button>
+      <p id="selamMesaji"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Bilgisayar Mühendisliği 1. sınıf proje ödevi &copy; <span id="yil"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
-
-
-<!-- görkem --> 
